@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import './App.css'
+import Scene3D from './Scene3D'
 
 const linkedin = 'https://www.linkedin.com/in/benjamin-nasha-777116321/'
 const github = 'https://github.com/benjaminnashaelonga'
@@ -111,6 +112,7 @@ function App() {
 
   return (
     <main>
+      <Scene3D />
       <nav className="navbar">
         <a href="#home" className="logo" onClick={closeMenu}>
           BN<span>.</span>
